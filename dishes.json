@@ -1,0 +1,702 @@
+[
+  {
+    "name": "Margherita Pizza",
+    "price": 8.99,
+    "details": "Classic Italian pizza with fresh tomatoes, mozzarella cheese, basil, and olive oil.",
+    "image": "https://images.unsplash.com/photo-1601924582975-7f7f91b3d8d3",
+    "category": "Italian"
+  },
+  {
+    "name": "Pepperoni Pizza",
+    "price": 9.99,
+    "details": "Pepperoni, cheese, and tomato sauce on a crispy crust.",
+    "image": "https://images.unsplash.com/photo-1548365328-9b3a1a1a1a1a",
+    "category": "Italian"
+  },
+  {
+    "name": "Hawaiian Pizza",
+    "price": 10.99,
+    "details": "Ham, pineapple, and cheese on a tomato sauce base.",
+    "image": "https://images.unsplash.com/photo-1548365328-9b3a1a1a1a1b",
+    "category": "Italian"
+  },
+  {
+    "name": "BBQ Chicken Pizza",
+    "price": 11.99,
+    "details": "Grilled chicken, BBQ sauce, onions, and cheese.",
+    "image": "https://images.unsplash.com/photo-1548365328-9b3a1a1a1a1c",
+    "category": "Italian"
+  },
+  {
+    "name": "Veggie Supreme Pizza",
+    "price": 10.49,
+    "details": "Bell peppers, onions, mushrooms, olives, and cheese.",
+    "image": "https://images.unsplash.com/photo-1548365328-9b3a1a1a1a1d",
+    "category": "Italian"
+  },
+  {
+    "name": "Neapolitan Pizza",
+    "price": 9.49,
+    "details": "Traditional pizza with fresh tomatoes, mozzarella, and basil.",
+    "image": "https://images.unsplash.com/photo-1548365328-9b3a1a1a1a1e",
+    "category": "Italian"
+  },
+  {
+    "name": "Chicago Deep Dish Pizza",
+    "price": 12.99,
+    "details": "Thick crust pizza with cheese, tomato sauce, and toppings.",
+    "image": "https://images.unsplash.com/photo-1548365328-9b3a1a1a1a1f",
+    "category": "Italian"
+  },
+  {
+    "name": "Burger (Beef)",
+    "price": 8.99,
+    "details": "Juicy beef patty with lettuce, tomato, and cheese.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+    "category": "American"
+  },
+  {
+    "name": "Cheeseburger",
+    "price": 9.49,
+    "details": "Beef patty topped with cheddar cheese, lettuce, tomato, and pickles.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58ce",
+    "category": "American"
+  },
+  {
+    "name": "Veggie Burger",
+    "price": 8.49,
+    "details": "Grilled veggie patty with lettuce, tomato, and vegan mayo.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cf",
+    "category": "American"
+  },
+  {
+    "name": "Chicken Burger",
+    "price": 9.99,
+    "details": "Grilled chicken breast with lettuce, tomato, and mayo.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cg",
+    "category": "American"
+  },
+  {
+    "name": "Fish and Chips",
+    "price": 11.49,
+    "details": "Battered fish with crispy fries and tartar sauce.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58ch",
+    "category": "British"
+  },
+  {
+    "name": "Fried Chicken",
+    "price": 10.99,
+    "details": "Crispy fried chicken with herbs and spices.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58ci",
+    "category": "American"
+  },
+  {
+    "name": "Chicken Tikka Masala",
+    "price": 12.99,
+    "details": "Chicken in creamy tomato curry with spices.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cj",
+    "category": "Indian"
+  },
+  {
+    "name": "Butter Chicken",
+    "price": 13.49,
+    "details": "Tender chicken in rich buttery tomato sauce.",
+    "image": "https://images.unsplash.com/photo-1627308595216-4fd06a26b5a3",
+    "category": "Indian"
+  },
+  {
+    "name": "Paneer Butter Masala",
+    "price": 11.99,
+    "details": "Cottage cheese in creamy butter sauce.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58ck",
+    "category": "Indian"
+  },
+  {
+    "name": "Rogan Josh",
+    "price": 14.99,
+    "details": "Lamb curry with Kashmiri spices.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cl",
+    "category": "Indian"
+  },
+  {
+    "name": "Biryani (Chicken)",
+    "price": 12.49,
+    "details": "Fragrant rice with spiced chicken.",
+    "image": "https://images.unsplash.com/photo-1604908177520-472c3f5c86e2",
+    "category": "Indian"
+  },
+  {
+    "name": "Biryani (Mutton)",
+    "price": 13.99,
+    "details": "Fragrant rice with spiced mutton.",
+    "image": "https://images.unsplash.com/photo-1604908177520-472c3f5c86e3",
+    "category": "Indian"
+  },
+  {
+    "name": "Hyderabadi Biryani",
+    "price": 14.49,
+    "details": "Spicy biryani from Hyderabad.",
+    "image": "https://images.unsplash.com/photo-1604908177520-472c3f5c86e4",
+    "category": "Indian"
+  },
+  {
+    "name": "Pulao",
+    "price": 9.99,
+    "details": "Fragrant rice with vegetables and spices.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cm",
+    "category": "Indian"
+  },
+  {
+    "name": "Dal Makhani",
+    "price": 8.99,
+    "details": "Creamy black lentils with butter.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cn",
+    "category": "Indian"
+  },
+  {
+    "name": "Palak Paneer",
+    "price": 10.49,
+    "details": "Spinach and cottage cheese curry.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58co",
+    "category": "Indian"
+  },
+  {
+    "name": "Chole Bhature",
+    "price": 9.49,
+    "details": "Chickpea curry with fried bread.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cp",
+    "category": "Indian"
+  },
+  {
+    "name": "Samosa",
+    "price": 4.99,
+    "details": "Crispy pastry with spiced potato filling.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cq",
+    "category": "Indian"
+  },
+  {
+    "name": "Spring Rolls",
+    "price": 6.99,
+    "details": "Crispy rolls with vegetable filling.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cr",
+    "category": "Chinese"
+  },
+  {
+    "name": "Sushi (Nigiri)",
+    "price": 15.99,
+    "details": "Rice topped with fresh fish.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245754",
+    "category": "Japanese"
+  },
+  {
+    "name": "Sushi (Maki Roll)",
+    "price": 14.99,
+    "details": "Rolled sushi with seaweed and fillings.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245755",
+    "category": "Japanese"
+  },
+  {
+    "name": "Ramen",
+    "price": 11.99,
+    "details": "Noodle soup with pork and eggs.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245756",
+    "category": "Japanese"
+  },
+  {
+    "name": "Udon Noodle Soup",
+    "price": 10.99,
+    "details": "Thick noodles in savory broth.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245757",
+    "category": "Japanese"
+  },
+  {
+    "name": "Pho",
+    "price": 9.99,
+    "details": "Vietnamese noodle soup with beef.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245758",
+    "category": "Vietnamese"
+  },
+  {
+    "name": "Pad Thai",
+    "price": 12.49,
+    "details": "Stir-fried noodles with shrimp and peanuts.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245759",
+    "category": "Thai"
+  },
+  {
+    "name": "Tom Yum Soup",
+    "price": 8.49,
+    "details": "Spicy Thai soup with lemongrass.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245760",
+    "category": "Thai"
+  },
+  {
+    "name": "Hot Pot",
+    "price": 16.99,
+    "details": "Boiling pot with meats and vegetables.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245761",
+    "category": "Chinese"
+  },
+  {
+    "name": "Mapo Tofu",
+    "price": 10.99,
+    "details": "Spicy tofu with minced meat.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245762",
+    "category": "Chinese"
+  },
+  {
+    "name": "Kung Pao Chicken",
+    "price": 11.49,
+    "details": "Chicken with peanuts and chili.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245763",
+    "category": "Chinese"
+  },
+  {
+    "name": "Sweet and Sour Pork",
+    "price": 12.99,
+    "details": "Pork in sweet and sour sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245764",
+    "category": "Chinese"
+  },
+  {
+    "name": "General Tso’s Chicken",
+    "price": 13.49,
+    "details": "Fried chicken in sweet sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245765",
+    "category": "Chinese"
+  },
+  {
+    "name": "Dumplings (Pork)",
+    "price": 7.99,
+    "details": "Steamed dumplings with pork filling.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245766",
+    "category": "Chinese"
+  },
+  {
+    "name": "Gyoza",
+    "price": 8.49,
+    "details": "Pan-fried dumplings with pork.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245767",
+    "category": "Japanese"
+  },
+  {
+    "name": "Shawarma (Chicken)",
+    "price": 9.99,
+    "details": "Marinated chicken in pita bread.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245768",
+    "category": "Middle Eastern"
+  },
+  {
+    "name": "Falafel",
+    "price": 6.99,
+    "details": "Fried chickpea balls with tahini.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245769",
+    "category": "Middle Eastern"
+  },
+  {
+    "name": "Hummus Plate",
+    "price": 7.49,
+    "details": "Chickpea dip with pita bread.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245770",
+    "category": "Middle Eastern"
+  },
+  {
+    "name": "Tacos (Beef)",
+    "price": 8.99,
+    "details": "Beef tacos with salsa and cheese.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245771",
+    "category": "Mexican"
+  },
+  {
+    "name": "Tacos (Chicken)",
+    "price": 9.49,
+    "details": "Chicken tacos with salsa and cheese.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245772",
+    "category": "Mexican"
+  },
+  {
+    "name": "Quesadilla",
+    "price": 8.49,
+    "details": "Cheese-filled tortilla.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245773",
+    "category": "Mexican"
+  },
+  {
+    "name": "Burrito",
+    "price": 10.99,
+    "details": "Large tortilla with fillings.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245774",
+    "category": "Mexican"
+  },
+  {
+    "name": "Enchiladas",
+    "price": 11.49,
+    "details": "Rolled tortillas with sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245775",
+    "category": "Mexican"
+  },
+  {
+    "name": "Nachos",
+    "price": 9.99,
+    "details": "Chips with cheese and toppings.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245776",
+    "category": "Mexican"
+  },
+  {
+    "name": "Chili Con Carne",
+    "price": 10.49,
+    "details": "Spicy meat stew with beans.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245777",
+    "category": "Mexican"
+  },
+  {
+    "name": "Steak (Ribeye)",
+    "price": 19.99,
+    "details": "Grilled ribeye steak.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245778",
+    "category": "American"
+  },
+  {
+    "name": "Grilled Salmon",
+    "price": 16.99,
+    "details": "Grilled salmon fillet.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245779",
+    "category": "Seafood"
+  },
+  {
+    "name": "Fish Tacos",
+    "price": 12.49,
+    "details": "Fish tacos with cabbage slaw.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245780",
+    "category": "Mexican"
+  },
+  {
+    "name": "Coconut Curry",
+    "price": 13.99,
+    "details": "Chicken in coconut curry.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245781",
+    "category": "Thai"
+  },
+  {
+    "name": "Massaman Curry",
+    "price": 14.49,
+    "details": "Beef in Massaman curry.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245782",
+    "category": "Thai"
+  },
+  {
+    "name": "Yellow Curry",
+    "price": 13.49,
+    "details": "Chicken in yellow curry.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245783",
+    "category": "Thai"
+  },
+  {
+    "name": "Green Curry",
+    "price": 13.99,
+    "details": "Chicken in green curry.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245784",
+    "category": "Thai"
+  },
+  {
+    "name": "Phanaeng Curry",
+    "price": 14.99,
+    "details": "Beef in Phanaeng curry.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245785",
+    "category": "Thai"
+  },
+  {
+    "name": "Red Curry",
+    "price": 13.49,
+    "details": "Chicken in red curry.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245786",
+    "category": "Thai"
+  },
+  {
+    "name": "Lamb Chops",
+    "price": 18.99,
+    "details": "Grilled lamb chops.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245787",
+    "category": "American"
+  },
+  {
+    "name": "Rack of Lamb",
+    "price": 22.99,
+    "details": "Roasted rack of lamb.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245788",
+    "category": "American"
+  },
+  {
+    "name": "Pork Ribs",
+    "price": 15.99,
+    "details": "BBQ pork ribs.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245789",
+    "category": "American"
+  },
+  {
+    "name": "BBQ Ribs",
+    "price": 16.49,
+    "details": "Smoky BBQ ribs.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245790",
+    "category": "American"
+  },
+  {
+    "name": "Meatloaf",
+    "price": 12.99,
+    "details": "Homemade meatloaf.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245791",
+    "category": "American"
+  },
+  {
+    "name": "Shepherd’s Pie",
+    "price": 13.49,
+    "details": "Meat pie with mashed potatoes.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245792",
+    "category": "British"
+  },
+  {
+    "name": "Lasagna",
+    "price": 14.99,
+    "details": "Layered pasta with meat sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245793",
+    "category": "Italian"
+  },
+  {
+    "name": "Spaghetti Bolognese",
+    "price": 11.99,
+    "details": "Pasta with meat sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245794",
+    "category": "Italian"
+  },
+  {
+    "name": "Carbonara",
+    "price": 12.49,
+    "details": "Pasta with bacon and eggs.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245795",
+    "category": "Italian"
+  },
+  {
+    "name": "Alfredo Pasta",
+    "price": 11.49,
+    "details": "Pasta in creamy Alfredo sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245796",
+    "category": "Italian"
+  },
+  {
+    "name": "Pesto Pasta",
+    "price": 10.99,
+    "details": "Pasta with basil pesto.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245797",
+    "category": "Italian"
+  },
+  {
+    "name": "Mac and Cheese",
+    "price": 9.49,
+    "details": "Cheesy macaroni pasta.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245798",
+    "category": "American"
+  },
+  {
+    "name": "Gnocchi",
+    "price": 10.49,
+    "details": "Potato dumplings with sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245799",
+    "category": "Italian"
+  },
+  {
+    "name": "Risotto (Mushroom)",
+    "price": 12.99,
+    "details": "Creamy rice with mushrooms.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245800",
+    "category": "Italian"
+  },
+  {
+    "name": "Risotto (Seafood)",
+    "price": 15.99,
+    "details": "Creamy rice with seafood.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245801",
+    "category": "Italian"
+  },
+  {
+    "name": "Paella",
+    "price": 16.49,
+    "details": "Spanish rice with seafood.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245802",
+    "category": "Spanish"
+  },
+  {
+    "name": "Tapas Platter",
+    "price": 14.99,
+    "details": "Assortment of small dishes.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245803",
+    "category": "Spanish"
+  },
+  {
+    "name": "Bruschetta",
+    "price": 7.99,
+    "details": "Toasted bread with tomato topping.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245804",
+    "category": "Italian"
+  },
+  {
+    "name": "Caprese Salad",
+    "price": 8.49,
+    "details": "Tomato, mozzarella, basil salad.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245805",
+    "category": "Italian"
+  },
+  {
+    "name": "Caesar Salad",
+    "price": 9.99,
+    "details": "Romaine lettuce with Caesar dressing.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245806",
+    "category": "American"
+  },
+  {
+    "name": "Greek Salad",
+    "price": 10.49,
+    "details": "Feta cheese, olives, cucumber salad.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245807",
+    "category": "Greek"
+  },
+  {
+    "name": "Cobb Salad",
+    "price": 11.99,
+    "details": "Chicken, bacon, avocado salad.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245808",
+    "category": "American"
+  },
+  {
+    "name": "Lobster Roll",
+    "price": 18.99,
+    "details": "Lobster meat in a roll.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245809",
+    "category": "Seafood"
+  },
+  {
+    "name": "Clam Chowder",
+    "price": 9.49,
+    "details": "Creamy soup with clams.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245810",
+    "category": "American"
+  },
+  {
+    "name": "Oyster Rockefeller",
+    "price": 16.99,
+    "details": "Baked oysters with herbs.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245811",
+    "category": "Seafood"
+  },
+  {
+    "name": "Crab Cakes",
+    "price": 14.99,
+    "details": "Fried crab cakes.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245812",
+    "category": "Seafood"
+  },
+  {
+    "name": "Shrimp Scampi",
+    "price": 15.49,
+    "details": "Shrimp in garlic butter sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245813",
+    "category": "Italian"
+  },
+  {
+    "name": "Scallops (Seared)",
+    "price": 17.99,
+    "details": "Seared scallops.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245814",
+    "category": "Seafood"
+  },
+  {
+    "name": "Ratatouille",
+    "price": 11.49,
+    "details": "Vegetable stew.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245815",
+    "category": "French"
+  },
+  {
+    "name": "Coq au Vin",
+    "price": 16.49,
+    "details": "Chicken in red wine.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245816",
+    "category": "French"
+  },
+  {
+    "name": "Beef Stroganoff",
+    "price": 14.49,
+    "details": "Beef in sour cream sauce.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245817",
+    "category": "Russian"
+  },
+  {
+    "name": "Wiener Schnitzel",
+    "price": 13.99,
+    "details": "Breaded veal cutlet.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245818",
+    "category": "Austrian"
+  },
+  {
+    "name": "Goulash",
+    "price": 12.49,
+    "details": "Beef stew with paprika.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245819",
+    "category": "Hungarian"
+  },
+  {
+    "name": "Pierogi",
+    "price": 9.99,
+    "details": "Dumplings with potato filling.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245820",
+    "category": "Polish"
+  },
+  {
+    "name": "Empanadas",
+    "price": 8.99,
+    "details": "Pastry with meat filling.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245821",
+    "category": "Latin American"
+  },
+  {
+    "name": "Arepas",
+    "price": 7.49,
+    "details": "Cornmeal cakes.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245822",
+    "category": "Latin American"
+  },
+  {
+    "name": "Poutine",
+    "price": 10.99,
+    "details": "Fries with cheese curds and gravy.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245823",
+    "category": "Canadian"
+  },
+  {
+    "name": "Jambalaya",
+    "price": 13.49,
+    "details": "Rice with sausage and shrimp.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245824",
+    "category": "Cajun"
+  },
+  {
+    "name": "Gumbo",
+    "price": 12.99,
+    "details": "Thick stew with okra and seafood.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245825",
+    "category": "Cajun"
+  },
+  {
+    "name": "Cornbread",
+    "price": 5.99,
+    "details": "Sweet cornbread.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245826",
+    "category": "American"
+  },
+  {
+    "name": "Cheesecake",
+    "price": 6.99,
+    "details": "Creamy cheesecake dessert.",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245827",
+    "category": "Dessert"
+  }
+]

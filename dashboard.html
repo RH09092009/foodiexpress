@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FoodieExpress</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FoodieExpress</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="profile">
+            <h2>Profile Management</h2>
+            <form class="profile-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" value="John Doe" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" value="john@example.com" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" value="+1 234 567 8900" required>
+
+                <label for="address">Address:</label>
+                <textarea id="address" required>123 Main St, City, State, ZIP</textarea>
+
+                <button type="submit">Update Profile</button>
+            </form>
+        </section>
+
+        <section class="order-history">
+            <h2>Order History</h2>
+            <div class="orders">
+                <div class="order-card">
+                    <h3>Order #12345</h3>
+                    <p>Pizza Palace - Margherita Pizza, Garlic Bread</p>
+                    <p>Total: $18.98</p>
+                    <p>Status: Delivered</p>
+                    <button class="reorder">Reorder</button>
+                </div>
+                <div class="order-card">
+                    <h3>Order #12344</h3>
+                    <p>Burger Joint - Cheeseburger, Fries</p>
+                    <p>Total: $12.99</p>
+                    <p>Status: Delivered</p>
+                    <button class="reorder">Reorder</button>
+                </div>
+                <div class="order-card">
+                    <h3>Order #12343</h3>
+                    <p>Sushi Spot - California Roll, Miso Soup</p>
+                    <p>Total: $22.99</p>
+                    <p>Status: Delivered</p>
+                    <button class="reorder">Reorder</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="favorites">
+            <h2>Favorite Restaurants</h2>
+            <div class="restaurant-grid">
+                <div class="restaurant-card">
+                    <img src="https://via.placeholder.com/300x200?text=Pizza+Palace" alt="Pizza Palace">
+                    <h3>Pizza Palace</h3>
+                    <p>Italian Cuisine</p>
+                    <span class="rating">⭐ 4.5</span>
+                    <a href="menu.html" class="view-menu">View Menu</a>
+                </div>
+                <div class="restaurant-card">
+                    <img src="https://via.placeholder.com/300x200?text=Sushi+Spot" alt="Sushi Spot">
+                    <h3>Sushi Spot</h3>
+                    <p>Japanese Cuisine</p>
+                    <span class="rating">⭐ 4.7</span>
+                    <a href="menu.html" class="view-menu">View Menu</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 FoodieExpress. All rights reserved.</p>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

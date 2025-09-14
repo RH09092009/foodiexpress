@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart & Checkout - FoodieExpress</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FoodieExpress</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cart-main">
+        <section class="cart-sidebar">
+            <h2>Your Cart</h2>
+            <div class="cart-items">
+                <div class="cart-item">
+                    <img src="https://via.placeholder.com/80x60?text=Margherita+Pizza" alt="Margherita Pizza">
+                    <div class="item-details">
+                        <h4>Margherita Pizza</h4>
+                        <p>$12.99</p>
+                        <div class="quantity">
+                            <button class="qty-btn">-</button>
+                            <span>1</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-item">Remove</button>
+                </div>
+                <div class="cart-item">
+                    <img src="https://via.placeholder.com/80x60?text=Garlic+Bread" alt="Garlic Bread">
+                    <div class="item-details">
+                        <h4>Garlic Bread</h4>
+                        <p>$5.99</p>
+                        <div class="quantity">
+                            <button class="qty-btn">-</button>
+                            <span>2</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-item">Remove</button>
+                </div>
+            </div>
+            <div class="cart-total">
+                <p>Subtotal: $25.97</p>
+                <p>Tax: $2.10</p>
+                <p>Delivery: $3.99</p>
+                <p><strong>Total: $32.06</strong></p>
+            </div>
+        </section>
+
+        <section class="checkout">
+            <h2>Checkout</h2>
+            <form class="checkout-form">
+                <h3>Delivery Address</h3>
+                <input type="text" placeholder="Street Address" required>
+                <input type="text" placeholder="City" required>
+                <input type="text" placeholder="State" required>
+                <input type="text" placeholder="ZIP Code" required>
+
+                <h3>Payment Method</h3>
+                <div class="payment-options">
+                    <label>
+                        <input type="radio" name="payment" value="cash" checked>
+                        Cash on Delivery
+                    </label>
+                    <label>
+                        <input type="radio" name="payment" value="card">
+                        Credit/Debit Card
+                    </label>
+                    <label>
+                        <input type="radio" name="payment" value="wallet">
+                        Mobile Wallet
+                    </label>
+                </div>
+
+                <div class="card-details" style="display: none;">
+                    <input type="text" placeholder="Card Number">
+                    <input type="text" placeholder="Expiry Date (MM/YY)">
+                    <input type="text" placeholder="CVV">
+                </div>
+
+                <button type="submit" class="place-order">Place Order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 FoodieExpress. All rights reserved.</p>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

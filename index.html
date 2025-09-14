@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieExpress - Delicious Food Delivered</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FoodieExpress</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Delicious Food Delivered to Your Doorstep</h1>
+            <p>Order from your favorite restaurants and enjoy fresh, hot meals in minutes.</p>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for restaurants or food items...">
+                <button>Search</button>
+            </div>
+            <div class="location-search">
+                <input type="text" id="location-input" placeholder="Enter your location...">
+                <button id="location-btn">Find Restaurants Near Me</button>
+            </div>
+            <a href="restaurants.html" class="cta-button">Order Now</a>
+        </section>
+
+        <section class="map-section">
+            <h2>Find Restaurants Near You</h2>
+            <div id="map" style="height: 400px; width: 100%;"></div>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Restaurants</h2>
+            <div class="restaurant-grid">
+                <div class="restaurant-card">
+                    <img src="https://via.placeholder.com/300x200?text=Pizza+Palace" alt="Pizza Palace">
+                    <h3>Pizza Palace</h3>
+                    <p>Italian Cuisine</p>
+                    <span class="rating">⭐ 4.5</span>
+                    <span class="delivery-time">30-45 min</span>
+                </div>
+                <div class="restaurant-card">
+                    <img src="https://via.placeholder.com/300x200?text=Burger+Joint" alt="Burger Joint">
+                    <h3>Burger Joint</h3>
+                    <p>American Cuisine</p>
+                    <span class="rating">⭐ 4.2</span>
+                    <span class="delivery-time">20-30 min</span>
+                </div>
+                <div class="restaurant-card">
+                    <img src="https://via.placeholder.com/300x200?text=Sushi+Spot" alt="Sushi Spot">
+                    <h3>Sushi Spot</h3>
+                    <p>Japanese Cuisine</p>
+                    <span class="rating">⭐ 4.7</span>
+                    <span class="delivery-time">25-40 min</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="trending">
+            <h2>Trending Dishes</h2>
+            <div class="dish-grid">
+                <div class="dish-card">
+                    <img src="https://via.placeholder.com/200x150?text=Margherita+Pizza" alt="Margherita Pizza">
+                    <h4>Margherita Pizza</h4>
+                    <p>$12.99</p>
+                </div>
+                <div class="dish-card">
+                    <img src="https://via.placeholder.com/200x150?text=Cheeseburger" alt="Cheeseburger">
+                    <h4>Cheeseburger</h4>
+                    <p>$8.99</p>
+                </div>
+                <div class="dish-card">
+                    <img src="https://via.placeholder.com/200x150?text=California+Roll" alt="California Roll">
+                    <h4>California Roll</h4>
+                    <p>$15.99</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 FoodieExpress. All rights reserved.</p>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

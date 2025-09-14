@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Pizza Palace - FoodieExpress</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FoodieExpress</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="restaurant-details">
+            <img src="https://via.placeholder.com/1200x300?text=Pizza+Palace+Banner" alt="Pizza Palace Banner" class="banner">
+            <div class="details">
+                <h1>Pizza Palace</h1>
+                <p>Italian Cuisine</p>
+                <span class="rating">⭐ 4.5</span>
+                <span class="delivery-time">30-45 min</span>
+                <p>123 Main St, City, State</p>
+            </div>
+        </section>
+
+        <section class="menu">
+            <h2>Menu</h2>
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="Italian">Italian</button>
+                <button class="category-btn" data-category="American">American</button>
+                <button class="category-btn" data-category="Indian">Indian</button>
+                <button class="category-btn" data-category="Chinese">Chinese</button>
+                <button class="category-btn" data-category="Japanese">Japanese</button>
+                <button class="category-btn" data-category="Thai">Thai</button>
+                <button class="category-btn" data-category="Mexican">Mexican</button>
+                <button class="category-btn" data-category="Seafood">Seafood</button>
+                <button class="category-btn" data-category="Dessert">Dessert</button>
+            </div>
+            <div class="menu-grid" id="menu-grid">
+                <!-- Dishes loaded dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 FoodieExpress. All rights reserved.</p>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
